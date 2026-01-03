@@ -1,0 +1,17 @@
+<svg width="192" height="192" viewBox="0 0 192 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="192" height="192" rx="42" fill="url(#gradient)"/>
+  <path d="M96 48C96 43.5817 99.5817 40 104 40H136C140.418 40 144 43.5817 144 48V144C144 148.418 140.418 152 136 152H104C99.5817 152 96 148.418 96 144V48Z" fill="white" opacity="0.9"/>
+  <circle cx="120" cy="72" r="8" fill="#667eea"/>
+  <circle cx="120" cy="96" r="8" fill="#667eea"/>
+  <circle cx="120" cy="120" r="8" fill="#667eea"/>
+  <path d="M48 48C48 43.5817 51.5817 40 56 40H72C76.4183 40 80 43.5817 80 48V64C80 68.4183 76.4183 72 72 72H56C51.5817 72 48 68.4183 48 64V48Z" fill="white" opacity="0.9"/>
+  <path d="M48 88C48 83.5817 51.5817 80 56 80H72C76.4183 80 80 83.5817 80 88V104C80 108.418 76.4183 112 72 112H56C51.5817 112 48 108.418 48 104V88Z" fill="white" opacity="0.9"/>
+  <path d="M48 128C48 123.582 51.5817 120 56 120H72C76.4183 120 80 123.582 80 128V144C80 148.418 76.4183 152 72 152H56C51.5817 152 48 148.418 48 144V128Z" fill="white" opacity="0.9"/>
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="192" y2="192" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#667eea"/>
+      <stop offset="0.5" stop-color="#764ba2"/>
+      <stop offset="1" stop-color="#f093fb"/>
+    </linearGradient>
+  </defs>
+</svg>
